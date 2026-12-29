@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHIELD Hosting</title>
+
+    <!-- Подключаем твои файлы. Обрати внимание: папка bace, как у тебя -->
+    <link rel="stylesheet" href="bace/reset.css">
+    <link rel="stylesheet" href="bace/bace.css">
+    <link rel="stylesheet" href="blocks/header.css">
+    <link rel="stylesheet" href="blocks/main.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="header">
+    <div class="header__container">
+        <!-- Логотип. Пока картинки нет, будет просто текст, но мы стилизуем его -->
+        <a href="#" class="header__logo">
+            <img src="img/img.png" alt="Shield" class="header__logo__img">
+            <span class="header__logo-icon"></span> <!-- Заглушка вместо иконки -->
+            SHIELD
+        </a>
+
+        <!-- Меню -->
+        <nav class="header__nav">
+            <a href="#" class="header__link">Home</a>
+            <a href="#" class="header__link">About Us</a>
+            <a href="#" class="header__link">Service</a>
+            <a href="#" class="header__link">Contact Us</a>
+        </nav>
+
+        <!-- Кнопка Login -->
+        <a href="#" class="header__login-btn">Login</a>
+    </div>
+</header>
+
+<!-- ОСНОВНОЙ БЛОК (Первый экран) -->
+<main class="main">
+    <section class="hero">
+        <div class="hero__container">
+            <!-- Левая часть с текстом -->
+            <div class="hero__content">
+                <h1 class="hero__title">Fully Managed Cloud & Web Hosting</h1>
+                <p class="hero__subtitle">Dedicated resources, full root access, & easy scaling. It's the virtual private server you've been craving</p>
+                <a href="#" class="hero__button">View Pricing</a>
+            </div>
+
+            <!-- Правая часть с картинкой -->
+            <div class="hero__image-wrapper">
+                <!-- Сюда потом вставишь картинку из figma. Пока пустой блок -->
+                <img src="img/hero-girl.png" alt="Девушка за компьютером" class="hero__image">
+            </div>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>
